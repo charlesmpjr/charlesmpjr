@@ -23,7 +23,7 @@ I build the systems behind financial operations, retail data and engineering ana
 
 | Project | What I built |
 |---|---|
-| [Olga, delamination solver](https://charlesmpjr.github.io/charlesmpjr/#delamination-solver) | PhD finite element software for damage between the layers of composite beams, covering all seven delamination cases |
+| [Olga, delamination solver](https://charlesmpjr.github.io/charlesmpjr/#delamination-solver) | PhD finite element software in MATLAB and Python for damage between the layers of composite beams, covering all seven delamination cases |
 | [Beam analysis platform](https://charlesmpjr.github.io/charlesmpjr/#beam-platform) | The solver rewritten in Python and used from a browser |
 | [Digital twin for engines](https://charlesmpjr.github.io/charlesmpjr/#digital-twin) | Estimates remaining engine life from live sensor data, using NASA's C-MAPSS dataset |
 | [AI evaluation](https://charlesmpjr.github.io/charlesmpjr/#ai-evaluation) | Original engineering problems and reference solutions for testing AI models |
