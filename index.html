@@ -3,115 +3,177 @@
 <head>
 <meta charset="utf-8">
 <title>Charles Possatti portfolio</title>
-<meta name="claude:search" content="Data engineering portfolio of Charles Mota Possatti Junior: selected projects in data pipelines, event-driven monitoring, LLM agents and predictive maintenance, with skills and links. Readers browse projects and open the public code. Dark plum page with a grid of 880 squares, one per day of reprocessed data. Also a résumé or personal site.">
-<meta name="description" content="Senior Data & AI Engineer. Data pipelines, event-driven integrations, observability and LLM products in production.">
+<meta name="claude:search" content="Portfolio of Charles Mota Possatti Junior, data and AI engineer with an aerospace background. Detailed case studies: payroll-loan platform, credit calculator, data warehouse, compliance, cloud monitoring, digital twin, composite delamination solver. Each gives the problem, what was built and the result. Dark plum page with a project index. Also a résumé or personal site.">
+<meta name="description" content="Data and AI engineer with an aerospace background: the systems I built, the problem behind each one, and how they work.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#1a0f1f;--deep:#2a1a32;--ink:#fff;--soft:#cfc2d8;--rose:#ff8fa3;--dusk:#8f7aa8}
+:root{color-scheme:dark;--bg:#1a0f1f;--deep:#2a1a32;--ink:#fff;--soft:#d3c7dc;--rose:#ff8fa3;--line:#4a3656}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.deep{background:var(--deep)}
 .in{max-width:1240px;margin:auto}
-h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
 h1,h2{font-weight:300;letter-spacing:-.02em}
 h1{font-size:clamp(36px,5vw,52px)}
-h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:32px}
-h3{font-size:22px;font-weight:500;line-height:1.2}
-p{margin:0;max-width:66ch}
+h2{font-size:clamp(30px,3.6vw,42px)}
+h3{font-size:25px;font-weight:500}
+p{margin:0;max-width:68ch}
 a{color:var(--rose);text-underline-offset:4px}
 a:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:28px}
-nav a{color:var(--soft);text-decoration:none;min-height:44px;display:flex;align-items:center}
-nav a:hover{color:var(--ink)}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 56px;align-items:center}
-.hero p{color:var(--soft);font-size:17px;margin-top:20px}
-.hero .role{color:var(--ink);font-size:20px;margin-top:14px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.hero p{color:var(--soft);font-size:17px;margin-top:18px}
+.hero .role{color:var(--ink);font-size:20px}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.links a{min-height:44px;display:flex;align-items:center;padding:0 20px;border-radius:6px;border:1px solid var(--dusk);color:var(--ink);text-decoration:none}
-.links a:first-child{background:var(--rose);border-color:var(--rose);color:var(--bg);font-weight:600}
-figure{margin:0}
-figure svg{display:block;width:100%;height:auto}
-figcaption{color:var(--soft);margin-top:14px;font-size:15px}
-.deep{background:var(--deep)}
-.p{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 56px;padding:26px 0;border-top:1px solid #4a3656}
-.p small{display:block;color:var(--soft);font-size:14px;margin-top:6px}
-.p .t{color:#b9a6cc;font-size:14px;margin-top:10px}
-.p a{display:inline-block;margin-top:10px}
-dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin:0}
-dt{font:500 22px/1.2 "Inter Tight",Inter,sans-serif;margin-bottom:6px}
-dd{margin:0;color:var(--soft)}
+.links a{min-height:44px;display:flex;align-items:center;padding:0 20px;border-radius:6px;background:var(--rose);color:var(--bg);font-weight:600;text-decoration:none}
+.links a+a{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px #8f7aa8}
+.idx h3{font-size:18px;color:var(--rose);margin:0 0 6px}
+.idx ul{list-style:none;margin:0 0 24px;padding:0}
+.idx a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2px 20px;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.idx a:hover b{color:var(--rose)}
+.idx b{font-weight:600}
+.idx span{color:var(--soft);font-size:15px}
+.intro{color:var(--soft);margin-top:14px}
+article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px 64px;padding:40px 0;border-top:1px solid var(--line)}
+h2+.intro+div article:first-child,h2+div article:first-child{margin-top:36px}
+article small{display:block;color:var(--soft);font-size:15px;margin-top:10px}
+.stack{color:#c0aed2;font-size:14px;margin-top:14px}
+article ul{margin:16px 0;padding-left:20px;max-width:70ch}
+li{margin-bottom:9px}
+.flow{display:flex;flex-wrap:wrap;gap:8px 6px;margin:18px 0;padding:0;list-style:none;max-width:none}
+.flow li{margin:0;padding:7px 12px;border-radius:5px;background:#3c2747;font-size:14px}
+.deep .flow li{background:#442d51}
+.flow li+li::before{content:"→";color:var(--rose);margin-right:10px}
+.res{padding:16px 18px;border-radius:6px;background:var(--rose);color:var(--bg);max-width:70ch}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 64px;margin-top:32px}
+.more h3{font-size:19px;margin-bottom:6px}
+.more p{color:var(--soft)}
 footer{background:var(--rose);color:var(--bg)}
-footer a{color:var(--bg);font-weight:600}
+footer a{color:var(--bg);font-weight:600;margin-right:24px;display:inline-flex;min-height:44px;align-items:center}
 footer a:focus-visible{outline-color:var(--bg)}
-footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}
-footer h2{margin:0 0 10px}
-footer .go{display:flex;gap:24px}
-footer .go a{min-height:44px;display:flex;align-items:center}
-@media(max-width:820px){.hero,.p,dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero,article,.more{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.idx a{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band"><div class="in">
-<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<div class="hero">
+<header class="band"><div class="in hero">
 <div>
 <h1>Charles Mota Possatti Junior</h1>
-<p class="role">Senior Data &amp; AI Engineer, Tech Lead</p>
-<p>I ship data pipelines, event-driven integrations and LLM products on AWS and GCP, with the monitoring, alerting and automated tests that keep them running. 5+ years of data and AI in production, based in Veneto, Italy.</p>
-<div class="links"><a href="#projects">See the projects</a><a href="https://github.com/charlesmpjr">GitHub</a><a href="https://www.linkedin.com/in/charlesmottajr">LinkedIn</a></div>
+<p class="role">Data and AI engineer with an aerospace background</p>
+<p>I build the systems behind financial operations, retail data and engineering analysis: APIs, data pipelines, AI tools and numerical solvers. I also write my own finite element software as a PhD candidate at ITA, Brazil's Aeronautics Institute of Technology.</p>
+<p>Below is what I built, the problem behind each project and how it works.</p>
+<div class="links"><a href="https://www.linkedin.com/in/charlesmottajr">LinkedIn</a><a href="https://github.com/charlesmpjr">GitHub</a></div>
 </div>
-<figure>
-<svg id="days" viewBox="0 0 800 440" role="img" aria-label="Grid of 880 squares, one for each day of history reprocessed"></svg>
-<figcaption>Each square is one day of warehouse history. All 880 were reprocessed for USD 0.004.</figcaption>
-</figure>
-</div>
+<nav class="idx" id="idx" aria-label="Projects"></nav>
 </div></header>
-
-<section class="band" id="projects"><div class="in">
-<h2>Selected projects</h2>
-<div id="list"></div>
-<p style="color:var(--soft);margin-top:20px">Client code is confidential, so those projects are described without it.</p>
-</div></section>
-
-<section class="band deep" id="skills"><div class="in">
-<h2>Skills</h2>
-<dl>
-<div><dt>Data</dt><dd>Python, SQL, pandas, ETL/ELT, star schema, BigQuery, Athena, PostgreSQL, MySQL, Apache Beam, Airflow</dd></div>
-<div><dt>AI</dt><dd>LLMs, agents, MCP, RAG, LangChain, LLM evaluation, benchmarks, scikit-learn, PyTorch, TensorFlow</dd></div>
-<div><dt>Cloud</dt><dd>AWS (Lambda, ECS Fargate, EventBridge, S3, RDS, CloudWatch), GCP (Cloud Run, BigQuery), Docker</dd></div>
-<div><dt>Engineering</dt><dd>FastAPI, Django, REST, pytest, Git Flow, CI/CD, code review, mentoring</dd></div>
-<div><dt>Currently building up</dt><dd>Azure (Functions, Service Bus, Key Vault, App Insights), Databricks, Terraform/Bicep, Boomi</dd></div>
-<div><dt>Languages</dt><dd>Portuguese, English C2, Italian B2, German A2</dd></div>
-</dl>
-</div></section>
-
-<footer class="band" id="contact"><div class="in">
-<div><h2>Get in touch</h2><p>LinkedIn is the best way to reach me.</p></div>
-<div class="go"><a href="https://www.linkedin.com/in/charlesmottajr">LinkedIn</a><a href="https://github.com/charlesmpjr">GitHub</a></div>
-</div></footer>
-
+<main>
+<section class="band deep" id="data-ai"><div class="in"><h2>Data, software and AI</h2><p class="intro">Built at Connecta, where I led the Automation, Data and AI team.</p><div id="A"></div></div></section>
+<section class="band" id="engineering"><div class="in"><h2>Engineering and research</h2><p class="intro">Aerospace structures, simulation and test engineering.</p><div id="B"></div></div></section>
+<section class="band deep" id="more"><div class="in"><h2>Other work</h2><div class="more" id="C"></div></div></section>
+<section class="band" id="skills"><div class="in"><h2>Tools I use</h2><div class="more">
+<div><h3>Data</h3><p>Python, SQL, pandas, BigQuery, Athena, PostgreSQL, MySQL, star schemas, Power BI, DAX</p></div>
+<div><h3>AI</h3><p>LLM agents, MCP, RAG, LangChain, structured output, LLM evaluation, scikit-learn, PyTorch, TensorFlow</p></div>
+<div><h3>Software and cloud</h3><p>FastAPI, SQLAlchemy, React, Next.js, Docker, pytest, Git, AWS, Google Cloud, Terraform</p></div>
+<div><h3>Engineering</h3><p>MATLAB, finite elements, cohesive zone models, ANSYS Fluent, SolidWorks, CANoe, CANalyzer, CANape, ECU-Test, G-code</p></div>
+<div><h3>Languages</h3><p>Portuguese, English C2, Italian B2, German A2</p></div>
+</div></div></section>
+</main>
+<footer class="band" id="contact"><div class="in"><h2>Get in touch</h2><p style="margin:10px 0 14px">I live in Veneto, Italy. LinkedIn is the best way to reach me.</p><a href="https://www.linkedin.com/in/charlesmottajr">LinkedIn</a><a href="https://github.com/charlesmpjr">GitHub</a></div></footer>
 <script>
 {
-const P=[
-["Event-driven monitoring and alerting","Connecta, on AWS","A failed job could go unnoticed for days. Serverless functions now check jobs and pipelines and alert the team on Microsoft Teams within 30 minutes.","AWS Lambda, CloudWatch, EventBridge, Teams webhook, Python"],
-["Consumer-goods data warehouse","Connecta, on AWS and GCP","Pipeline from MySQL to a star schema with partitioning, MERGE and dedup views. Containers run daily on ECS Fargate and Cloud Run Jobs.","Python, ECS Fargate, S3, Athena, BigQuery, SQL"],
-["LLM agents, MCP and RAG","Connecta","LLM-based decision loops for enterprise clients, and a Spec-Driven Development agent via MCP that produces specs, EARS criteria and execution plans.","LLM, MCP, RAG, LangChain, Python"],
-["Frontier AI model evaluation","Mercor, remote","Tasks with hidden graders, rubrics and reproducible environments; coding-agent calibration and multi-LLM comparison against reference solutions.","LLM evaluation, Python, NumPy, SciPy, Linux"],
-["Payroll-loan platform","Connecta, in production","Platform built from scratch: layout engine and bank file flows, plus compliance, pricing and document OCR APIs. Releases go out with nightly regression tests.","FastAPI, PostgreSQL, React, Docker, AWS, pytest"],
-["Cloud cost platform","Connecta, on AWS and GCP","Daily consolidation of AWS and GCP billing into one table, with per-client classification and Power BI reports. It saves the team 10–15 hours of work a week.","Python, BigQuery, Cloud Run, Power BI"],
-["Digital Twin for predictive maintenance","Personal project","Remaining-useful-life prediction for engines (NASA C-MAPSS) with Random Forest and Bayesian updating. MQTT telemetry, FastAPI with WebSocket, React dashboard, Docker Compose and tests.","Python, FastAPI, MQTT, React, Docker, pytest"],
-["Engine health at taxi power","Personal project, exploratory","Feasibility probe on synthetic data: can engine wear be read at low power, when bleed air and accessory load mask it? A turbojet model with simple baselines and a physics fit.","Python, simulation","taxi-engine-health"],
-["Delamination beam solver","Personal project","NumPy solver for delamination in laminated beams, using a global-local beam element with a bilinear damage law. Rewritten from part of my own MATLAB software.","Python, NumPy","delamination-beam-solver"],
-["Production data and KPIs","EssilorLuxottica","Analysis of throughput, defects and machine performance, with KPI dashboards for engineering and management.","Python, pandas, Power BI, Excel"]
+const A=[
+{id:"payroll-loans",n:"Payroll-loan management platform (GC2)",s:"Monthly deduction files for public agencies",c:"Built end to end from January 2026",
+p:"Loans to public servants are repaid through payroll deductions, and every agency wants its monthly file in its own format. The operation grew from 12 to 172 agreements in a few months while still running on Excel, macros and e-mail. Building the file for one new agreement could take 2 to 8 hours.",
+f:["Preview file","Validation","Agency file","Submission","Return file","Cycle closed"],
+b:["Described each agency's file format as data, not code, so a new agreement needs a new layout definition and no software release.","Added a readiness check that marks each record as ready, not found or missing fields before a file is generated.","Processed the return files, including rejected and partial deductions, so each record can be followed through the cycle.","Separated business rules from database, files and screens, with one use case per file.","Ran nightly browser tests over the whole operating script and used the findings to fix defects."],
+r:"The platform brings the full monthly cycle into one system with a web interface, in place of separate spreadsheets.",t:"Python, FastAPI, SQLAlchemy, PostgreSQL, Next.js, Docker, AWS, Terraform, Playwright"},
+{id:"layout-engine",n:"Layout engine: documents to structured data",s:"Reads file specifications with an LLM",c:"Companion service to the loan platform",
+p:"Payroll processors publish their file specifications as PDFs, screenshots or spreadsheets. Copying field positions by hand is slow, and one wrong position only shows up when the final file is rejected.",
+f:["PDF, image, Excel or CSV","Ingest","Extract","Adapt","Validate","JSON layout"],
+b:["Used an LLM to read the document, with its answer constrained to a fixed JSON schema.","Rejected and retried any output that did not match the schema, so a plausible but malformed answer cannot go through.","Kept the four stages independent, so each can be tested alone and new input types can be added."],
+r:"The approved layout goes into a versioned catalogue that the loan platform uses directly to generate files.",t:"Python, FastAPI, Pydantic, JSON Schema, pypdf, openpyxl, LLM structured output"},
+{id:"credit-calculator",n:"Payroll-loan calculator (C3)",s:"Installments, taxes and effective rates to the cent",c:"In production, also installed on client servers",
+p:"Going from a loan amount to an installment is direct. The reverse, finding the loan that gives the customer an exact amount after tax and within a rate limit, has no closed formula. The most precise earlier version took 6 to 10 seconds per calculation.",
+b:["Designed a two-phase search: first match the amount the customer receives, then approach the target rate without ever exceeding it.","Calculated the effective rate with Newton-Raphson, falling back to Brent's method for difficult cases.","Removed a one-cent rounding difference by settling the residue in the last installment, checked for terms of 12 to 96 months.","Covered new loans, refinancing and portability, which follow different tax rules.","Shipped it as a versioned Docker image with request-level logs, so clients can run and audit it themselves."],
+r:"Calculation time fell to 2 to 3 seconds. Version 1.4 shipped with 310 automated tests and 92% code coverage.",t:"Python, FastAPI, Pydantic, Loguru, pytest, Docker"},
+{id:"retail-warehouse",n:"Colgate-Palmolive store data warehouse",s:"Field visits turned into daily retail metrics",c:"Maintained and expanded, on AWS and Google Cloud",
+p:"Field teams record what they find in stores: products, shelf space and displays. That data sat in an external MySQL database and had to reach the client's reports every day, without duplicates.",
+f:["MySQL","Daily container job","Staging tables","Merge","BigQuery star schema","Power BI"],
+b:["Loaded small tables in full and large ones by day, in batches, with checks for data already loaded.","Used staging tables and a merge step so a failed day can simply be run again.","Partitioned the tables so queries read only the days they need.","Added a product-line dimension and the SOS and SOE retail metrics, share of shelf and share of extra displays."],
+r:"The same job handles daily loads and history. I used it to reload 880 days without duplicating records.",t:"Python, SQL, MySQL, BigQuery, Cloud Run, ECS Fargate, S3, Athena, Docker"},
+{id:"compliance",n:"Banking compliance services (A12R)",s:"Checks required before offering a loan",c:"In production",
+p:"Before contacting a customer or offering a loan, lenders must check industry registries: blocked contacts, registered loans and authorised agents.",
+b:["Put three separate registries behind one API with a consistent response.","Signed the requests cryptographically, as the registry operator requires.","Processed large customer lists in batches so memory use stays constant.","Built a mock mode to test without touching the real registries, and packaged the service without source code for client servers."],
+r:"Each check leaves a record that can be shown in an audit.",t:"Python, FastAPI, PostgreSQL, Alembic, JWS signatures, Sentry, Docker"},
+{id:"self-check-in",n:"Self check-in and door access (BMS)",s:"From booking to building access without staff",c:"Backend for a short-stay rental operator",
+p:"Staff had to collect guest documents informally and register each guest by hand on building portals, some of which have no API.",
+f:["Booking received","Check-in link sent","Guest form and documents","Access request","Access released"],
+b:["Synchronised bookings from the reservation channel and sent the link only for new ones.","Modelled access release as explicit states, with growing waits between retries and a log of every attempt.","Automated the browser where a portal had no API.","Validated uploads and cleaned up files if a later step failed."],
+r:"Every release can be traced: when it was tried, what failed and when access was granted.",t:"Python, FastAPI, PostgreSQL, SQLAlchemy async, Selenium, WhatsApp, Docker"},
+{id:"cloud-operations",n:"Cloud monitoring and cost control",s:"Failure alerts and daily AWS and Google Cloud costs",c:"AWS and Google Cloud",
+p:"The team learned that an API was down when users complained, hours or days later. Cloud costs were assembled by hand from two providers' invoices.",
+b:["Wrote serverless checks that call four critical APIs every 30 minutes. One posts a regular status report to Microsoft Teams, the other only speaks up on failure.","Inventoried more than 60 AWS resources and defined tags to show what each was for.","Collected both providers' costs daily into one model, classified by client and service, with Power BI reports."],
+r:"Failures are found within 30 minutes, and cost reporting takes 10 to 15 fewer hours of manual work a week.",t:"AWS Lambda, CloudWatch, Python, BigQuery, Cloud Run, Power BI"},
+{id:"bi-portal",n:"Client reporting portal",s:"One secure place for each client's Power BI reports",c:"Several clients on one platform",
+p:"Each client needed access to its own Power BI reports, and third-party portal software was expensive.",
+b:["Built administration of companies, users, access groups and custom menus.","Restricted each user to the reports and menus assigned to their profile.","Added usage tracking to show which reports are actually opened."],
+r:"Replacing the third-party software cut its cost by 90%.",t:"Next.js, React, TypeScript, Power BI, AWS EC2"}
 ];
-document.getElementById("list").innerHTML=P.map(([n,w,d,t,r])=>`<article class="p"><div><h3>${n}</h3><small>${w}</small></div><div><p>${d}</p><p class="t">${t}</p>${r?`<a href="https://github.com/charlesmpjr/${r}">View the code</a>`:""}</div></article>`).join("");
-const c=["#5b4570","#6f5788","#8f7aa8","#b08fb4","#d98fac","#ff8fa3"];
-let s="";
-for(let i=0;i<880;i++){const x=Math.floor(i/22),y=i%22,k=Math.min(5,Math.max(0,Math.floor(x/40*6+((i*37)%11)/11-.5)));s+=`<rect x="${x*20+2}" y="${y*20+2}" width="16" height="16" rx="2" fill="${c[k]}"/>`}
-document.getElementById("days").innerHTML=s;
+const B=[
+{id:"delamination-solver",n:"Olga: delamination in composite beams",s:"Finite element software from my PhD",c:"PhD research at ITA",
+p:"Carbon-fibre laminates can separate between layers without visible damage. Commercial finite element codes can model this, but they are expensive and heavy to run. My thesis develops a beam element that represents this damage through the thickness at a lower cost.",
+f:["Laminate and loads","Finite element solution","Layer opening","Damage law","Reduced stiffness","Next load step"],
+b:["Combined a global displacement field with local layer-by-layer terms, so the number of unknowns does not grow with the number of plies.","Modelled all seven delamination cases: opening, sliding, tearing and every combination of them.","Implemented four softening laws and several mixed-mode failure criteria that can be swapped and compared.","Supported beams of variable thickness and parallel runs for parameter studies.","Built a desktop interface for geometry, material, loads, stress maps, damage curves and 3D views."],
+r:"Predicted fracture energies and peak loads fall in the same order of magnitude as published carbon-epoxy data. An earlier stage of the work was written up as a COBEM 2023 paper, COB-2023-0266.",t:"MATLAB, App Designer, finite elements, cohesive zone models, parallel computing"},
+{id:"beam-platform",n:"Web platform for composite beam analysis",s:"The solver rewritten in Python, used from a browser",c:"Personal research project",
+p:"The MATLAB solver needs a licence and a desktop. I wanted to run simulations from a browser and keep their results.",
+f:["Browser","API","Job queue","Python solver","Stored results"],
+b:["Rewrote the core solver, about 2,000 lines of MATLAB, as separate Python modules for material, mesh, interpolation, damage and solution.","Set the original MATLAB results as the reference for checking the new code.","Ran long simulations in background workers so the interface stays responsive.","Tested material matrices, ply sequences, the solver and the API."],
+r:"The whole platform, five services, starts with a single Docker Compose command.",t:"Python, NumPy, FastAPI, Celery, Redis, MySQL, React, Docker"},
+{id:"digital-twin",n:"Digital twin for aircraft engines",s:"Remaining life estimated from live sensor data",c:"Personal project on NASA's C-MAPSS engine data",
+p:"Maintenance decisions need two answers: how many cycles an engine has left, and how sure we are. The estimate should also change as new sensor readings arrive.",
+f:["Engine simulator","MQTT messages","Life and health models","API","Live dashboard"],
+b:["Predicted remaining useful life with a random forest trained on engine sensor readings.","Updated the probability of each health state with Bayesian inference on every cycle.","Streamed readings and predictions to the dashboard over WebSocket.","Built fleet, engine and simulation pages, plus maintenance reports, in Portuguese, Italian and English."],
+r:"A simulated engine can be followed from healthy to critical, with the estimate updating as data arrives.",t:"Python, scikit-learn, FastAPI, MQTT, React, TypeScript, Docker"},
+{id:"ai-evaluation",n:"Engineering problems for evaluating AI models",s:"Testing whether AI can do real engineering",c:"Mercor, remote",
+p:"AI models can give engineering answers that sound right and are wrong. Finding out takes problems with a verifiable answer, written by someone who knows the field.",
+b:["Wrote original problems in aerodynamics, composite materials, metallurgy and mechanical engineering.","Prepared reference solutions, scoring criteria and reproducible environments.","Ran several AI models on the same problems and compared their reasoning with the reference to adjust the difficulty."],
+r:"The scoring rests on numerical results and physical reasoning, not on how convincing the answer sounds.",t:"Python, NumPy, SciPy, Linux, LLM evaluation"},
+{id:"aorta-simulation",n:"Blood flow in an aortic aneurysm",s:"Fluid and vessel wall simulated together",c:"UFMG Bioengineering Laboratory, 2017 to 2020",
+p:"In an aneurysm, blood flow deforms the artery wall and the wall changes the flow, so both have to be simulated together.",
+b:["Built 3D models of the aorta.","Simulated the interaction of blood and vessel wall over the cardiac cycle.","Analysed pressure, velocity, wall shear stress and wall displacement.","Guided undergraduate students on related projects."],
+r:"The results went into quarterly technical reports on how the aneurysm behaves during a heartbeat.",t:"ANSYS Fluent, SolidWorks, AutoCAD, fluid-structure interaction"},
+{id:"adas-testing",n:"Driver-assistance system testing",s:"Automated tests on hardware benches",c:"IAV do Brasil, 2023 to 2024",
+p:"Driver-assistance functions have to be proven against their requirements before they reach a vehicle, and each test campaign produces large volumes of signals.",
+b:["Wrote functional test cases from system requirements and automated them on hardware-in-the-loop benches.","Automated the collection and analysis of vehicle telemetry and diagnostic traces.","Built internal tools to search and view test results."],
+r:"Reports linked each requirement to its test case and result.",t:"Python, SQL, CANoe, CANalyzer, CANape, ECU-Test, Django, Docker"},
+{id:"eyewear-production",n:"Eyewear machining and production data",s:"CNC programming and quality analysis",c:"EssilorLuxottica, Pederobba, 2024 to 2025",
+p:"Eyewear parts have tight tolerances, so machine settings and quality data need to be read together.",
+b:["Programmed and calibrated a CNC machine: toolpaths, tooling and machining parameters.","Inspected parts against technical drawings and CAD models.","Analysed throughput, defects and machine performance to guide adjustments."],
+r:"Engineering and management received production and quality dashboards built from this data.",t:"G-code, CAD/CAM, Python, pandas, Power BI"}
+];
+const C=[
+["Document reading API","Extracts names, tax numbers and signatures from scanned Brazilian loan documents, with image clean-up before OCR. Python, Tesseract, PyMuPDF."],
+["Contract onboarding API","Registers a customer and contract in one signed request. Each external provider is a separate adapter. FastAPI, JWT, ECDSA."],
+["Loan document generator","Turns loan contracts and cost statements into print-ready templates filled with contract data. Python, PHP, HTML."],
+["Field team management system","Worked on route upload and approval, store records, vacancies and user access. React, TypeScript, Laravel."],
+["Bank file automation","Desktop tool to process deduction files, later moved from SQLite to PostgreSQL. Python."],
+["Scheduled reports by e-mail","Runs a database query every day and e-mails the result as a file. AWS Lambda, EventBridge, SES."],
+["Specification agent","Turns a request into a specification, acceptance criteria and an execution plan before any code is written. LLMs, MCP."],
+["Team leadership","Ran the backlog, reviewed code, led validation sessions with business users and trained QA and development trainees."],
+["Precision measurement","C++ software for a non-contact measurement system, with instrument calibration. UFMG metrology centre."],
+["Carbon-fibre wings and hand prosthesis","Undergraduate research at UFMG: manufacturing composite wings, then engineering data for a prosthetic hand."]
+];
+const $=i=>document.getElementById(i),li=a=>a.map(x=>`<li>${x}</li>`).join("");
+const card=x=>`<article id="${x.id}"><div><h3>${x.n}</h3><small>${x.c}</small><p class="stack">${x.t}</p></div><div><p>${x.p}</p>${x.f?`<ol class="flow" aria-label="How it flows">${li(x.f)}</ol>`:""}<ul>${li(x.b)}</ul><p class="res">${x.r}</p></div></article>`;
+$("A").innerHTML=A.map(card).join("");$("B").innerHTML=B.map(card).join("");
+$("C").innerHTML=C.map(([n,d])=>`<div><h3>${n}</h3><p>${d}</p></div>`).join("");
+const ix=(h,L)=>`<h3>${h}</h3><ul>${L.map(x=>`<li style="margin:0"><a href="#${x.id}"><b>${x.n}</b><span>${x.s}</span></a></li>`).join("")}</ul>`;
+$("idx").innerHTML=ix("Data, software and AI",A)+ix("Engineering and research",B);
+if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
 }
 </script>
 </body>

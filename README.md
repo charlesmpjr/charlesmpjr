@@ -1,33 +1,34 @@
 # Charles Mota Possatti Junior
 
-**Senior Data & AI Engineer, Tech Lead** · Veneto, Italy
+**Data and AI engineer with an aerospace background** · Veneto, Italy
 
-I ship data pipelines, event-driven integrations and LLM products on AWS and GCP, with the monitoring, alerting and automated tests that keep them running.
+I build the systems behind financial operations, retail data and engineering analysis. I am also a PhD candidate at ITA, Brazil's Aeronautics Institute of Technology, where I write my own finite element software.
 
-### [View my full portfolio →](https://charlesmpjr.github.io/charlesmpjr/)
+### [Read the full portfolio: the problem, what I built and the result of each project →](https://charlesmpjr.github.io/charlesmpjr/)
 
-## Selected work
+## Data, software and AI
 
-| Project | Result | Stack |
-|---|---|---|
-| Event-driven monitoring | Failed jobs that went unnoticed for days now alert the team within 30 minutes | AWS Lambda, EventBridge, CloudWatch |
-| Consumer-goods data warehouse | 880 days of history reprocessed for USD 0.004 | ECS Fargate, Athena, BigQuery, SQL |
-| Cloud cost platform | AWS and GCP billing consolidated daily in one table, saving the team 10–15 hours a week | BigQuery, Cloud Run, Power BI |
-| LLM agents, MCP and RAG | Decision loops for enterprise clients | LangChain, MCP, Python |
-| Digital Twin for predictive maintenance | Remaining-useful-life prediction for engines, served live (personal project) | FastAPI, MQTT, React, Docker |
+| Project | What I built |
+|---|---|
+| [Payroll-loan platform](https://charlesmpjr.github.io/charlesmpjr/#payroll-loans) | One system for the monthly deduction cycle of an operation that grew from 12 to 172 agreements on Excel |
+| [Layout engine](https://charlesmpjr.github.io/charlesmpjr/#layout-engine) | Reads file specifications from PDFs, images and spreadsheets with an LLM and returns validated JSON |
+| [Loan calculator](https://charlesmpjr.github.io/charlesmpjr/#credit-calculator) | Finds the exact loan for a target amount and rate; cut calculation time from 6–10 s to 2–3 s |
+| [Colgate-Palmolive data warehouse](https://charlesmpjr.github.io/charlesmpjr/#retail-warehouse) | Daily pipeline from store visits to shelf-share metrics |
+| [Banking compliance](https://charlesmpjr.github.io/charlesmpjr/#compliance) | One API for the registry checks required before offering a loan |
+| [Self check-in](https://charlesmpjr.github.io/charlesmpjr/#self-check-in) | Takes a guest from booking to building access without staff |
+| [Cloud monitoring and costs](https://charlesmpjr.github.io/charlesmpjr/#cloud-operations) | Finds API failures within 30 minutes and unifies AWS and Google Cloud costs |
+| [Client reporting portal](https://charlesmpjr.github.io/charlesmpjr/#bi-portal) | Gives each client secure access to its own Power BI reports |
 
-Client code is confidential, so client projects are described without it.
+## Engineering and research
 
-## Public code
-
-- [taxi-engine-health](https://github.com/charlesmpjr/taxi-engine-health): exploratory probe of engine wear at low power, on synthetic data
-- [delamination-beam-solver](https://github.com/charlesmpjr/delamination-beam-solver): NumPy solver for delamination in laminated beams
-
-## Skills
-
-- **Data:** Python, SQL, ETL/ELT, BigQuery, Athena, PostgreSQL, Apache Beam, Airflow
-- **AI:** LLMs, agents, MCP, RAG, LLM evaluation, scikit-learn, PyTorch, TensorFlow
-- **Cloud and engineering:** AWS, GCP, Docker, FastAPI, pytest, CI/CD
-- **Currently building up:** Azure, Databricks, Terraform/Bicep
+| Project | What I built |
+|---|---|
+| [Olga, delamination solver](https://charlesmpjr.github.io/charlesmpjr/#delamination-solver) | PhD finite element software for damage between the layers of composite beams, covering all seven delamination cases |
+| [Beam analysis platform](https://charlesmpjr.github.io/charlesmpjr/#beam-platform) | The solver rewritten in Python and used from a browser |
+| [Digital twin for engines](https://charlesmpjr.github.io/charlesmpjr/#digital-twin) | Estimates remaining engine life from live sensor data, using NASA's C-MAPSS dataset |
+| [AI evaluation](https://charlesmpjr.github.io/charlesmpjr/#ai-evaluation) | Original engineering problems and reference solutions for testing AI models |
+| [Aortic aneurysm simulation](https://charlesmpjr.github.io/charlesmpjr/#aorta-simulation) | Blood flow and vessel wall simulated together |
+| [Driver-assistance testing](https://charlesmpjr.github.io/charlesmpjr/#adas-testing) | Automated tests on hardware-in-the-loop benches at IAV |
+| [Eyewear production](https://charlesmpjr.github.io/charlesmpjr/#eyewear-production) | CNC programming and quality data analysis at EssilorLuxottica |
 
 [LinkedIn](https://www.linkedin.com/in/charlesmottajr)
