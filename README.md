@@ -10,9 +10,9 @@ I ship data pipelines, event-driven integrations and LLM products on AWS and GCP
 
 | Project | Result | Stack |
 |---|---|---|
-| Event-driven monitoring | Failures detected in 30 minutes instead of days, for USD 0.20/month | AWS Lambda, EventBridge, CloudWatch |
+| Event-driven monitoring | Failed jobs that went unnoticed for days now alert the team within 30 minutes | AWS Lambda, EventBridge, CloudWatch |
 | Consumer-goods data warehouse | 880 days of history reprocessed for USD 0.004 | ECS Fargate, Athena, BigQuery, SQL |
-| Cloud cost platform | 10–15 hours saved every week | BigQuery, Cloud Run, Power BI |
+| Cloud cost platform | AWS and GCP billing consolidated daily in one table, saving the team 10–15 hours a week | BigQuery, Cloud Run, Power BI |
 | LLM agents, MCP and RAG | Decision loops for enterprise clients | LangChain, MCP, Python |
 | Digital Twin for predictive maintenance | Remaining-useful-life prediction for engines, served live (personal project) | FastAPI, MQTT, React, Docker |
 
